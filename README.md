@@ -1,12 +1,16 @@
 # Task Manager
 
-A static task manager that uses the Supabase REST API for persistent task storage. The demonstration table is intentionally public and should contain test data only.
+A completed, responsive task manager built with HTML, CSS, and JavaScript. Tasks are managed through the Supabase REST API and include a title, optional description, and completion status. Users can create, view, edit, complete or reopen, and delete tasks. Changes are saved to the database and persist after refreshing the page.
 
-## Configure Supabase
+The page displays Vistula student ID **74017**.
 
-1. Create a separate Supabase project for this demonstration.
-2. Run `supabase.sql` in the project SQL editor to create the `tasks` table and its public Row Level Security policies.
-3. Copy the project URL and **publishable** API key into `supabaseUrl` and `supabasePublishableKey` in `config.json`. Do not put a service role key or database password in frontend files.
-4. Serve this directory with a local static web server and open `index.html`. The browser must be able to fetch `config.json`; opening the HTML directly as a `file://` URL is not supported.
+## Supabase setup
 
-The app loads all tasks, fetches an individual task when editing, and uses REST `POST`, `PATCH`, and `DELETE` requests. Updates and changes to completion status are saved in Supabase and remain available after refreshing.
+The app is ready to connect to a Supabase project. The project URL and publishable API key must be configured before running it:
+
+1. Use a separate Supabase project containing demonstration/test data only.
+2. Run `supabase.sql` in the Supabase SQL editor. It creates the `tasks` table and configures public Row Level Security policies for the required CRUD operations.
+3. Add the project URL and **publishable** API key to `supabaseUrl` and `supabasePublishableKey` in `config.json`. Keep service role keys and database passwords out of frontend code.
+4. Serve the project directory with a local static web server and open `index.html`. The app fetches `config.json`, so it cannot be opened directly using a `file://` URL.
+
+The config table name is `tasks`. The project credentials are intentionally not included in this repository.
