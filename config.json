@@ -1,5 +1,5 @@
 {
-  "supabaseUrl": "",
-  "supabasePublishableKey": "",
+  "supabaseUrl": "https://lktvsnexancopblwsrxb.supabase.co",
+  "supabasePublishableKey": "sb_publishable_OTpJCSXVzbIDdKXiUAt6ww_yfK5pNoz",
   "tableName": "tasks"
 }
