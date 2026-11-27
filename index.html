@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fb">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="page-header">
+        <div>
+          <p class="eyebrow">Stay focused</p>
+          <h1>Task Manager</h1>
+          <p class="student">Student ID: <span id="student-id">74017</span></p>
+        </div>
+        <div class="header-mark" aria-hidden="true">✓</div>
+      </header>
+
+      <section class="task-panel" aria-labelledby="form-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Your workspace</p>
+            <h2 id="form-heading">Add a task</h2>
+          </div>
+        </div>
+        <form id="task-form">
+          <label for="task-title">Title <span aria-hidden="true">*</span></label>
+          <input id="task-title" name="title" type="text" maxlength="200" required placeholder="What needs to get done?">
+
+          <label for="task-description">Description <span class="optional">(optional)</span></label>
+          <textarea id="task-description" name="description" rows="3" placeholder="Add a few details..."></textarea>
+
+          <div class="form-actions">
+            <button id="submit-button" class="button button-primary" type="submit">Add task</button>
+            <button id="cancel-edit" class="button button-quiet" type="button" hidden>Cancel edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="task-panel task-list-panel" aria-labelledby="tasks-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Make it happen</p>
+            <h2 id="tasks-heading">Your tasks</h2>
+          </div>
+          <button id="refresh-tasks" class="button button-quiet" type="button" aria-label="Refresh tasks">Refresh</button>
+        </div>
+        <p id="status-message" class="status-message" role="status" aria-live="polite">Loading tasks...</p>
+        <ul id="task-list" class="task-list" aria-label="Tasks"></ul>
+      </section>
+      <footer>Tasks are saved to your Supabase database.</footer>
+    </main>
+  </body>
+</html>
