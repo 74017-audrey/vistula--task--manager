@@ -14,3 +14,8 @@ The app is ready to connect to a Supabase project. The project URL and publishab
 4. Serve the project directory with a local static web server and open `index.html`. The app fetches `config.json`, so it cannot be opened directly using a `file://` URL.
 
 The config table name is `tasks`. The project credentials are intentionally not included in this repository.
+
+## Team Collaboration
+My contribution to my partner's repository :https://github.com/Emmanuel-73942/Vistula-task-manager-/pull/1
+
+My partner's contribution to my repository :https://github.com/Emmanuel-73942/Vistula-task-manager-
